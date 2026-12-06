@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E293B,100:00B4D8&height=220&section=header&text=Munish%20Vijay&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud%20%26%20Infrastructure&descSize=19&descAlignY=60&animation=twinkling&font=Outfit" width="100%" alt="Munish Vijay header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,100:00B4D8&height=200&section=header&text=Munish%20Vijay&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Munish Vijay header" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=850&lines=DevOps+%7C+Cloud+Infrastructure+%7C+Automation;AWS+%7C+Linux+%7C+Docker+%7C+Jenkins;Learning%2C+Building%2C+and+Improving+Every+Day" alt="Typing introduction" />
